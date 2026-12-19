@@ -30,14 +30,14 @@ Python-Practical-KeshavKMuley-10665/
 ├── Unit 4/
 │   ├── 4.1-Log-Analyzer.py
 │   ├── 4.3-NumPy-Sales-Matrix.py
-│   ├── server.log
-│   ├── report.txt
-│   └── audit.txt
+│   ├── Server.log
+│   ├── Report.txt
+│   └── Audit.txt
 └── Unit 5/
     ├── 5.2-Student-Performance-Charts.py
     ├── 5.3-Business-Dashboard.py
     ├── Subject-Averages-Bar.png
     ├── Grade-Distribution-Pie.png
     ├── Percentage-Histogram.png
-    └── dashboard.png
+    └── Dashboard.png
 ```
