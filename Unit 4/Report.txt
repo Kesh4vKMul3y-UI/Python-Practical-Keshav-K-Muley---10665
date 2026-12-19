@@ -1,0 +1,20 @@
+=============================================
+        SERVER LOG ANALYSIS REPORT
+=============================================
+Log file         : server.log
+Total lines      : 25
+Total words      : 191
+Total characters : 1556
+---------------------------------------------
+Severity counts:
+  INFO     :  11  (44.0%)
+  WARNING  :   9  (36.0%)
+  ERROR    :   5  (20.0%)
+---------------------------------------------
+Top 5 most frequent words (in messages):
+  1. connection   7 times
+  2. from         7 times
+  3. payment      7 times
+  4. user         7 times
+  5. gateway      5 times
+=============================================
